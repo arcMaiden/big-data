@@ -1,0 +1,13 @@
+[project]
+name = "big-data"
+version = "1.0.0"
+description = "Курсовой проект: архитектура больших данных предприятия"
+readme = "README.md"
+license = "GPL-3.0-only"
+requires-python = ">=3.11"
+dependencies = [
+    "duckdb>=1.0",
+    "pandas>=2.2",
+    "pyarrow>=15",
+    "streamlit>=1.35",
+]
